@@ -2,6 +2,7 @@
   "sources": [
     "illegalstudio/context",
     "illegalstudio/darkbox",
+    "illegalstudio/folia-releases",
     "illegalstudio/gleaner-releases",
     "illegalstudio/lazyagent",
     "illegalstudio/reelmux"
